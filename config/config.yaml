@@ -1,0 +1,9 @@
+syn_flood_threshold: 100
+udp_volume_threshold: 10000
+icmp_flood_threshold: 50
+http_flood_threshold: 200
+slowloris_timeout: 30
+beacon_interval_tolerance: 5
+db_path: alerts/netshield.db
+dashboard_port: 8080
+log_level: INFO

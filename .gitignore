@@ -1,0 +1,8 @@
+data/cic-ids-2017/
+*.pcap
+*.csv.gz
+__pycache__
+.env
+*.db
+dist/
+build/

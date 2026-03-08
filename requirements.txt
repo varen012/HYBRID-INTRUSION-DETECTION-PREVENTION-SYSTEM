@@ -1,0 +1,11 @@
+scapy
+pyshark
+pandas
+websockets
+jinja2
+fpdf2
+matplotlib
+seaborn
+pyyaml
+sqlite3
+numpy
